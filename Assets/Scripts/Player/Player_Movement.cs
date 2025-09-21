@@ -11,15 +11,14 @@ public class Player_Movement : MonoBehaviour
     [SerializeField] private float speed = 1.0f;
     [SerializeField] private float force = 15f;
     [SerializeField] private int air_jumps = 2;
-    [SerializeField] Text text;
+    
 
     private int jump_count = 0;
     private Vector2 movement;
-    float test;
+    
     void Update()
     {
-        test += 1*Time.deltaTime;
-        text.text = test.ToString();
+        
         if(Input.GetKey(KeyCode.D))
         {
             movement.x = 1;
